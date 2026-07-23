@@ -1,4 +1,4 @@
-name: Build BEFS API
+name: Build empman API
 
 on:
   push:
@@ -19,10 +19,10 @@ jobs:
           dotnet-version: '8.0.x'
 
       - name: Restore
-        run: dotnet restore BEFS.sln
+        run: dotnet restore empman.sln
 
       - name: Build
-        run: dotnet build BEFS.sln --configuration Release --no-restore
+        run: dotnet build empman.sln --configuration Release --no-restore
 
       - name: Test
-        run: dotnet test BEFS.sln --no-build --verbosity normal
+        run: dotnet test empman.sln --no-build --verbosity normal
